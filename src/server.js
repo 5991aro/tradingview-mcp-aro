@@ -61,6 +61,7 @@ Drawing: draw_shape → horizontal_line, trend_line, rectangle, text
 Alerts: alert_create, alert_list, alert_delete
 Launch: tv_launch → auto-detect and start TradingView with CDP on any platform
 Panes: pane_list, pane_set_layout (s, 2h, 2v, 4, 6, 8), pane_focus, pane_set_symbol
+Maximize/restore one chart of a multi-chart layout ("maximize chart" / "restore chart"): pane_focus it, then ui_click by data-name "layoutFullscreen" (bottom-right toggle). Its aria-label shows the state: "Maximize chart" = normal, "Restore chart" = maximized — read it first, it is a toggle. Restore when the work is done.
 Tabs: tab_list, tab_new, tab_close, tab_switch
 
 CONTEXT MANAGEMENT:
